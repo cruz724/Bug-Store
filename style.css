@@ -1,0 +1,306 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+  background-color: black;
+}
+
+.container {
+  height: 100%;
+  width: 100%;
+  display: flex;
+  position: relative;
+  overflow: hidden;
+  padding: 0 10%;
+}
+
+#insect-img {
+  height: 90%;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.search {
+  position: relative;
+}
+
+.search i {
+  position: absolute;
+
+  left: 15px;
+  top: 50%;
+
+  transform: translateY(-50%);
+
+  color: gray;
+  font-size: 18px;
+}
+
+.search input {
+  width: 300px;
+  padding: 12px 15px 12px 45px;
+
+  border: none;
+  outline: none;
+  background-color: rgba(128, 128, 128, 0.204);
+  border-radius: 30px;
+
+  font-size: 16px;
+}
+
+.left {
+  padding: 1% 10% 5% 2%;
+  background-color: #fefefe;
+  width: 50%;
+}
+
+.nav-left {
+  height: 10%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.nav-left h1{
+  color: #1f2f28;
+  font-size: 28px;
+}
+
+.left-content {
+  height: 90%;
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  padding-left: 50px;
+}
+
+.vertical-text {
+  width: 120px;
+  height: 100%;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.vertical-text h1 {
+  font-size: 70px;
+  font-weight: 300;
+  transform: rotate(-90deg);
+  white-space: nowrap;
+  color: #1f2f28;
+}
+
+.classification-data {
+  width: 55%;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.classification-item {
+  width: 70%;
+
+  display: flex;
+  align-items: flex-start;
+
+  gap: 5px;
+
+  padding-bottom: 15px;
+
+  border-bottom: 1px solid #ddd;
+}
+
+.classification-item span {
+  width: 8px;
+  height: 8px;
+  background-color: #bd3d31;
+  border-radius: 50%;
+  margin-top: 8px;
+  margin-right: 5px;
+  flex-shrink: 0;
+}
+
+.item-text h3 {
+  font-size: 17px;
+  margin-bottom: 5px;
+}
+
+.item-text p {
+  font-size: 17px;
+  color: #555;
+}
+
+.right {
+  padding: 1% 5% 5% 2%;
+  background-color: #bd3d31;
+  width: 50%;
+}
+
+.nav-right {
+  height: 10%;
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+}
+
+.nav-right p {
+  color: white;
+  font-weight: 400;
+}
+
+.right-content {
+  height: 90%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding-left: 35%;
+}
+
+.title h1 {
+  color: white;
+  font-size: 50px;
+  font-weight: 400;
+  line-height: 1;
+  margin-bottom: 30px;
+}
+
+.details-section {
+  padding-top: 10px;
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  color: white;
+}
+
+.details-left {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.details-left img {
+  width: 60px;
+}
+
+.details-left p {
+  font-size: 14px;
+}
+
+.divider {
+  width: 1px;
+  height: 105px;
+  background-color: rgba(255, 255, 255, 0.5);
+}
+
+.details {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.detail-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.detail-item i {
+  font-size: 18px;
+  color: #f4d28d;
+}
+
+.detail-item h4 {
+  font-size: 13px;
+  font-weight: 400;
+  margin-bottom: 2px;
+}
+
+.detail-item p {
+  font-size: 13px;
+  
+}
+
+.price-section h2 {
+  margin-top: 20px;
+  color: #f4d28d;
+  font-size: 30px;
+}
+
+.actions {
+  margin-top: 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 15px;
+}
+
+.toggle-row {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  color: white;
+}
+
+.toggle-row p {
+  font-size: 14px;
+  font-weight: 400;
+}
+
+.toggle {
+  width: 38px;
+  height: 20px;
+  border-radius: 30px;
+  background-color: rgba(255, 255, 255, 0.3);
+  position: relative;
+  cursor: pointer;
+}
+
+.circle {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background-color: white;
+  position: absolute;
+  top: 50%;
+  left: 2px;
+  transform: translateY(-50%);
+  transition: 0.3s;
+}
+
+.toggle.active {
+  background-color: rgba(255, 255, 255, 0.5);
+}
+
+.toggle.active .circle {
+  left: 20px;
+}
+
+.actions button {
+  margin-top: 10px;
+  width: 200px;
+  padding: 13px 0;
+  border: none;
+  outline: none;
+  border-radius: 10px;
+  background-color: #e7d2a5;
+  color: #2b2b2b;
+  font-size: 18px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.actions button:hover {
+  transform: translateY(-2px);
+}
